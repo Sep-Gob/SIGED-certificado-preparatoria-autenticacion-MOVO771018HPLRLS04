@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MOVO771018HPLRLS04
+MOVO771018HPLRLS04
